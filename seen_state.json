@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_posted_date": "2026-12-08"
+  "last_posted_date": "2026-12-09"
  },
  "JTC000ETT26000094": {
   "first_seen": "2026-09-29T14:03:13.828153+08:00",
@@ -9,7 +9,7 @@
   "kw": [
    "container"
   ],
-  "closing": "2026-12-30T00:00:00+08:00"
+  "closing": "2026-12-21T00:00:00+08:00"
  },
  "JTC26T0023": {
   "first_seen": "2026-09-29T14:03:13.828153+08:00",
@@ -18,7 +18,7 @@
   "kw": [
    "container"
   ],
-  "closing": "2026-12-30T00:00:00+08:00"
+  "closing": "2026-12-21T00:00:00+08:00"
  },
  "MOESCHETQ26004441": {
   "first_seen": "2026-10-05T14:06:07.946360+08:00",
@@ -82,5 +82,14 @@
    "modular"
   ],
   "closing": "2026-12-18T00:00:00+08:00"
+ },
+ "DEFNGPP7126102131": {
+  "first_seen": "2026-12-09T19:53:41.675883+08:00",
+  "title": "Fabrication of Customised Glass Container , L-Bracket and Cover",
+  "url": "https://www.gebiz.gov.sg/ptn/opportunity/directlink.xhtml?docCode=DEFNGPP7126102131",
+  "kw": [
+   "container"
+  ],
+  "closing": "2026-12-21T00:00:00+08:00"
  }
 }
